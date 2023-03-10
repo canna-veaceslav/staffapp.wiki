@@ -1,0 +1,19 @@
+This page describes how to run and test this application with the current implementation. This implies that the project is not complete, but has some functionality. And This page just describes how to use this functionality.
+
+[Creating DB user](https://github.com/canna-veaceslav/staffapp/wiki/DB-Creating-user-STAFFAPP)
+
+[DB migration](https://github.com/canna-veaceslav/staffapp/wiki/DB-configuration)
+
+[Authentication](https://github.com/canna-veaceslav/staffapp/wiki/Authentication)
+
+[Logging](https://github.com/canna-veaceslav/staffapp/wiki/Logging)
+
+[Security](https://github.com/canna-veaceslav/staffapp/wiki/Security)
+
+[Run Backend](https://github.com/canna-veaceslav/staffapp/wiki/Run-application-and-test-registration-and-login)
+
+[Run Frontend](https://github.com/canna-veaceslav/staffapp/wiki/Run-Frontend)
+
+[Admin Panel](https://github.com/canna-veaceslav/staffapp/wiki/Admin-Panel)
+
+[Rest API integration](https://github.com/canna-veaceslav/staffapp/wiki/REST-API-Integration)
