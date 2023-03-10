@@ -1,0 +1,48 @@
+
+
+Backend API has next :
+
+    email
+    EmployeesService
+    LayoutService
+    ConfirmationTokenService
+    RegistrationService
+
+Backend API has next controllers (endpoints):
+
+    Home
+    Registration
+    Layout
+    Employees
+    Items
+    Reports
+
+Fronend API has next services:
+
+    authentication.service
+    auth-guard.service
+    dashboard.service
+    employees.service
+    layout.service
+
+Fronend API has next components:
+
+    admin
+    employees
+    add-employee
+    footer
+    header
+    home
+    items
+    login
+    logout
+    reports
+
+Integration between BACK and FRONT:
+
+    each controller on backend side returns a custome Reponse entity:
+    Response has inside a generic field 'data' where service put the answer form DB. Usually it a singletonMap with key and value;
+    Frontend when get a data using HttpClient receive a response which returns and Observable.
+    CustomeResponse is an interface which contains field 'data' with different types of arrays of different object: data:{locations?: Location [], location?: Location,employees?: Employee [], employee?: Employee,items?: Item [], item?: Item}
+    Every component.html usnig ngModel or *ngFor can operate with data from that CustomeResponse.
+
