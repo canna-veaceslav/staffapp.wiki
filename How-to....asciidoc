@@ -4,7 +4,7 @@ This page describes how to run and test this application with the current implem
 
 [DB migration](https://github.com/canna-veaceslav/staffapp/wiki/DB-configuration)
 
-[Authentication](https://github.com/canna-veaceslav/staffapp/wiki/Authentication)
+[Authentication] (https://github.com/canna-veaceslav/staffapp/wiki/Authentication)
 
 [Logging](https://github.com/canna-veaceslav/staffapp/wiki/Logging)
 
